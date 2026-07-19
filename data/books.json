@@ -1,0 +1,14 @@
+{
+    "9780134685991": {
+        "title": "Effective Java",
+        "author": "Joshua Bloch",
+        "total_copies": 3,
+        "available_copies": 3
+    },
+    "9780132350884": {
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "total_copies": 2,
+        "available_copies": 2
+    }
+}
